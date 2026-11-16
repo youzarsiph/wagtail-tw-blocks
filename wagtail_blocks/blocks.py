@@ -463,3 +463,19 @@ class ExpoSnackBlock(blocks.StructBlock):
         label = _("Expo snack embeds")
         value_class = values.ExpoSnackValue
         template = "wagtail/blocks/code/expo_snack.html"
+
+
+class MathBlock(blocks.StructBlock):
+    """Display mathematical expressions using LaTeX syntax."""
+
+    expression = blocks.TextBlock(
+        required=True,
+        help_text=_("Mathematical expression in LaTeX syntax"),
+    )
+
+    class Meta:
+        """Meta data"""
+
+        icon = "form"
+        label = _("Math")
+        template = "wagtail/blocks/math.html"

@@ -87,6 +87,11 @@ INSTALLED_APPS = [
 
   ![Document Demo](https://github.com/user-attachments/assets/5131c90c-bfee-4318-85db-5b8b92bd31ce)
 
+- **Math:** Render mathematical expressions using LaTeX syntax with `MathJax` or `KaTeX`.
+  (**Note:** Requires `MathJax` or `KaTeX` to be included in your template).
+
+  ![Math Demo](https://github.com/user-attachments/assets/79860400-e461-48fc-99ce-2010a7dc9ea)
+
 - **Diff:** Side-by-side visual comparison tools for images.
 
   ![Diff Demo](https://github.com/user-attachments/assets/0ec9e29c-7999-4671-acfc-d675cae74da3)
