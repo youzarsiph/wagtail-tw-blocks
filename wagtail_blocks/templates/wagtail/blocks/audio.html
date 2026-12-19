@@ -1,0 +1,19 @@
+<script
+  type="module"
+  src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.10.0/audio.js"
+></script>
+
+<div
+  class="card card-sm card-border border-base-300/50 bg-base-200/50 shadow-xs lg:card-md xl:card-lg 2xl:card-xl"
+>
+  <div class="card-body">
+    <strong class="card-title">{{ self.title }}</strong>
+    <p>{{ self.description }}</p>
+
+    <audio-player>
+      <audio-skin>
+        <audio src="{{ self.file.url }}"></audio>
+      </audio-skin>
+    </audio-player>
+  </div>
+</div>
