@@ -84,6 +84,19 @@ class AudioBlock(blocks.StructBlock):
         template = "wagtail/blocks/audio.html"
 
 
+class VideoBlock(blocks.StructBlock):
+    """Embed video files"""
+
+    file = DocumentChooserBlock()
+
+    class Meta:
+        """Meta data"""
+
+        icon = "media"
+        label = _("Video")
+        template = "wagtail/blocks/video.html"
+
+
 class CarouselBlock(blocks.StructBlock):
     """Carousel show images or content in a scrollable area."""
 

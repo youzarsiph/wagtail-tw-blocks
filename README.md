@@ -62,6 +62,10 @@ INSTALLED_APPS = [
 
   ![Audio Demo](https://github.com/user-attachments/assets/c1e20970-d3b5-457b-ad83-2e96c8d15e63)
 
+- **Video:** Embed Video files with a sleek, modern player.
+
+  ![Video Demo](https://github.com/user-attachments/assets/8f8be857-3364-4add-9b7a-f9320d45f29e)
+
 - **Carousel:** A responsive content and image slider with intuitive navigation.
 
   ![Carousel Demo](https://github.com/user-attachments/assets/24fa83ef-8ae3-485d-9284-b88d112cc089)

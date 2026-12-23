@@ -1,0 +1,13 @@
+<script
+  type="module"
+  src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.10.0/video.js"
+></script>
+
+<video-player>
+  <video-skin
+    class="block w-full aspect-video rounded-box bg-base-200/50 border border-base-300/50 shadow-xs"
+    style="--media-controls-before-start: visible"
+  >
+    <video src="{{ self.file.url }}" playsinline></video>
+  </video-skin>
+</video-player>
